@@ -1,0 +1,43 @@
+{
+  "skill": "dialectics-of-nature",
+  "version": "1.0.0",
+  "schema_version": 1,
+  "textbook": "本书编写组：《自然辩证法概论（2025年版）》（马克思主义理论研究和建设工程重点教材，第4版），高等教育出版社，2025年7月，ISBN 978-7-04-065175-1",
+  "chapters_count": 7,
+  "sections_count": 21,
+  "subsections_count": 54,
+  "routes_count": 8,
+  "knowledge_count": 75,
+  "terms_count": 85,
+  "corrections_count": 50,
+  "question_count": 52,
+  "textbook_reflections_count": 22,
+  "model_papers_count": 3,
+  "writing_methods_count": 12,
+  "teaching_cases_count": 16,
+  "interview_qa_count": 42,
+  "interview_zh_count": 30,
+  "interview_en_count": 12,
+  "chapter_counts": {
+    "0": 5,
+    "1": 17,
+    "2": 13,
+    "3": 14,
+    "4": 11,
+    "5": 13,
+    "6": 2
+  },
+  "coverage": "《自然辩证法概论（2025年版）》绪论+五章+结束语全分节精讲、85条核心概念辨析、50条高频纠错、22道原书思考题、3套零重合100分模拟卷、16组四步错解答疑、42道中英文讨论与口试问答及Word一键导出",
+  "content_origin": "2025年版教材结构化提炼、页码锚点对照、原创模拟题与评分标准、四步答疑实录与工科课程应用拓展（不含教材原文扫描件或私人路径）",
+  "sha256": {
+    "curriculum.json": "82decd44709158af68fed357f09ace5b7a9712efe897be37fdbdede3d9d91fe8",
+    "knowledge.json": "2128e4df3af95acb4e433ab173cacbaa4a5e87f5092cd70998e8eeff99f62a21",
+    "terms.json": "ef19b83bb624a0aed521621778fe73ae9a1a1d12183803490b291eead2b6cbc2",
+    "corrections.json": "603447f6c8353f191cd725316683ec25e183333dfec77810889cc517c2743409",
+    "question_bank.json": "a22b78ce1217f71d8da40658c98b289fe05655ecb1349a93dfed8697c9527369",
+    "blueprints.json": "861e627530dd73a085b67b6fa7434d3eb69f6a4caf35d8624ac04818d6ad9e7e",
+    "teaching_cases.json": "0ffb34e0eacdb8394833f5966a4d5d1b49d6cdf7f279851a43d561a7a07b8e0a",
+    "interview_qa.json": "5ead9e1dad44d56ca330c40b52057f86805369034dc080ba2ccd7d4c91dc53b7",
+    "knowledge.sqlite3": "37daad25a2a8ca238f36fa53197b56eacbe43f681d992b335b9d34722d5d0a66"
+  }
+}

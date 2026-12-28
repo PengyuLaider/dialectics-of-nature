@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "T001",
+    "term": "自然辩证法",
+    "en_or_alias": "Dialectics of Nature",
+    "chapter": 0,
+    "section": "0.1",
+    "book_pages": "1-2",
+    "category": "学科范畴",
+    "definition": "从属于马克思主义哲学又相对独立的学科，研究自然和科技发展一般规律、人类认识改造自然一般方法以及科技与社会相互作用一般原理。",
+    "distinction": "不是具体自然科学学科，也不等同于窄义中国科学技术哲学或西方科技哲学。",
+    "related_knowledge": [
+      "K00-001",
+      "K00-002"
+    ]
+  },
+  {
+    "id": "T002",
+    "term": "中国的科学技术哲学",
+    "en_or_alias": "Philosophy of Science and Technology in China",
+    "chapter": 0,
+    "section": "0.1",
+    "book_pages": "3",
+    "category": "学科范畴",
+    "definition": "源于自然辩证法并在学科建制上相承继，聚焦科技认识论、方法论与科技社会互动的哲学审视，专业哲学属性更突出。",
+    "distinction": "范围较自然辩证法窄（后者还含马政经与科社内容及思政意识形态功能），但二者都在马克思主义指导下展开。",
+    "related_knowledge": [
+      "K00-002"
+    ]
+  },
+  {
+    "id": "T003",
+    "term": "自然辩证法五大板块",
+    "en_or_alias": "Five Pillars of Dialectics of Nature",
+    "chapter": 0,
+    "section": "0.2",
+    "book_pages": "3-5",
+    "category": "理论体系",
+    "definition": "马克思主义自然观、科学技术观、科学技术方法论、科学技术社会论（四大基石）+ 中国的马克思主义科学技术观（中国化时代化最新形态）。",
+    "distinction": "体系既统一又开放，随科技进步和实践发展而不断丰富。",
+    "related_knowledge": [
+      "K00-003"
+    ]
+  },
+  {
+    "id": "T004",
+    "term": "自然观",
+    "en_or_alias": "View of Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "11",
+    "category": "本体论范畴",
+    "definition": "人们在实践中形成的关于自然界及其与人类关系的总观点，是认识和改造自然界的本体论基础和方法论前提。",
+    "distinction": "历经朴素唯物主义、机械唯物主义、辩证唯物主义阶段，当代发展为系统、人工、生态自然观。",
+    "related_knowledge": [
+      "K01-001",
+      "K01-005"
+    ]
+  },
+  {
+    "id": "T005",
+    "term": "原始神话自然观",
+    "en_or_alias": "Mythological View of Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "17-18",
+    "category": "历史形态",
+    "definition": "生产力极不发达条件下，借助物活论、神创论、灵魂不死、图腾崇拜和想象来解释并试图征服自然的早期观念。",
+    "distinction": "既是朴素唯物主义自然观的思想渊源，其“溯源解释”方式也孕育了科学思维的胚芽。",
+    "related_knowledge": [
+      "K01-011"
+    ]
+  },
+  {
+    "id": "T006",
+    "term": "自然哲学",
+    "en_or_alias": "Natural Philosophy",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "18-19",
+    "category": "历史形态",
+    "definition": "近代自然科学的前身，古代哲学与自然科学融合的整体知识形态，依靠经验观察和理性思辨探索自然秩序与原因。",
+    "distinction": "构成朴素唯物主义自然观的理论基础，冲破原始神话世界观桎梏。",
+    "related_knowledge": [
+      "K01-011"
+    ]
+  },
+  {
+    "id": "T007",
+    "term": "朴素唯物主义自然观",
+    "en_or_alias": "Naive Materialist View of Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "12-23",
+    "category": "历史形态",
+    "definition": "古代自然哲学家认为自然本原为一种或几种具体物质且永恒运动变化的自然观，以古代中国和古希腊为典型代表。",
+    "distinction": "具整体直观性、思辨臆测性、自发不彻底性；把握了总画面却无法科学说明细节。",
+    "related_knowledge": [
+      "K01-001",
+      "K01-002"
+    ]
+  },
+  {
+    "id": "T008",
+    "term": "天人合一",
+    "en_or_alias": "Harmony between Humanity and Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "14,19,50",
+    "category": "中国传统思想",
+    "definition": "古代中国自然观与生态哲学核心理念（“天地与我并生，而万物与我为一”），主张人源于自然并与自然和谐统一。",
+    "distinction": "与马克思主义自然观高度契合，构成生态自然观和习近平生态文明思想的中华优秀传统文化渊源。",
+    "related_knowledge": [
+      "K01-001",
+      "K01-009"
+    ]
+  },
+  {
+    "id": "T009",
+    "term": "机械唯物主义自然观",
+    "en_or_alias": "Mechanical Materialist View of Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "23-29",
+    "category": "历史形态",
+    "definition": "16—18世纪基于牛顿经典力学形成的自然观，将自然界和人都视为受外力因果支配的绝对不变机器。",
+    "distinction": "具机械性、不彻底性（上帝第一推动）、形而上学性；研究方法高于古希腊，自然观低于古希腊。",
+    "related_knowledge": [
+      "K01-003",
+      "K01-004"
+    ]
+  },
+  {
+    "id": "T010",
+    "term": "第一推动",
+    "en_or_alias": "First Impulse / Prime Mover",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "24,25,31",
+    "category": "批判概念",
+    "definition": "牛顿等人在绝对不变机械自然观中为解释天体切向运动起源而诉诸上帝的初始推力。",
+    "distinction": "集中暴露机械唯物主义的不彻底性，被康德星云假说打开突破口并为辩证唯物主义彻底否定。",
+    "related_knowledge": [
+      "K01-003",
+      "K01-004"
+    ]
+  },
+  {
+    "id": "T011",
+    "term": "辩证唯物主义自然观",
+    "en_or_alias": "Dialectical Materialist View of Nature",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "29-37",
+    "category": "核心形态",
+    "definition": "马克思、恩格斯依据19世纪科技成果批判继承前人合理思想创立的自然观，标志着马克思主义自然观的形成。",
+    "distinction": "具实践性、历史性、辩证性、批判性四大特征，实现唯物论与辩证法、自然史与人类史统一。",
+    "related_knowledge": [
+      "K01-005",
+      "K01-006"
+    ]
+  },
+  {
+    "id": "T012",
+    "term": "列宁物质观",
+    "en_or_alias": "Lenin's Concept of Matter",
+    "chapter": 1,
+    "section": "1.1",
+    "book_pages": "37",
+    "category": "哲学范畴",
+    "definition": "列宁总结19世纪末物理学革命并批判马赫主义提出：“物质是标志客观实在的哲学范畴……不依赖于我们的感觉而存在”。",
+    "distinction": "区分物质的哲学范畴与具体自然科学物质结构模型，破除“原子可分=物质消失”谬论。",
+    "related_knowledge": [
+      "K01-006"
+    ]
+  },
+  {
+    "id": "T013",
+    "term": "系统自然观",
+    "en_or_alias": "Systemic View of Nature",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "38-42",
+    "category": "当代形态",
+    "definition": "以系统科学为基础，认为自然界以系统方式存在，通过开放性、远离平衡态、非线性作用和涨落以分叉突现方式不可逆演化。",
+    "distinction": "具系统性、复杂性、演化性、广义性；在三大当代形态中提供“方法论基础”。",
+    "related_knowledge": [
+      "K01-007",
+      "K01-010"
+    ]
+  },
+  {
+    "id": "T014",
+    "term": "分叉与突现",
+    "en_or_alias": "Bifurcation and Emergence",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "38",
+    "category": "系统演化",
+    "definition": "自然界系统不可逆演化的两种基本方式：分叉指系统在临界点出现多条可能演化分支，突现指系统整体涌现出单个要素所不具备的新质。",
+    "distinction": "须与系统演化四机制（开放性、远离平衡态、非线性作用、涨落）准确区分。",
+    "related_knowledge": [
+      "K01-007"
+    ]
+  },
+  {
+    "id": "T015",
+    "term": "耗散结构论",
+    "en_or_alias": "Dissipative Structure Theory",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "40",
+    "category": "系统科学",
+    "definition": "普里戈金创立，论述开放系统在远离平衡态条件下通过与外界交换物质能量和非线性作用形成新的有序结构的条件与机制。",
+    "distinction": "与协同论（无序有序转化）、突变论（跃迁机制）、超循环论（生物大分子自组织）共同构成自组织理论群。",
+    "related_knowledge": [
+      "K01-015"
+    ]
+  },
+  {
+    "id": "T016",
+    "term": "天然自然界 / 人化自然界 / 人工自然界",
+    "en_or_alias": "Pristine / Humanized / Artificial Nature",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "43",
+    "category": "核心辨析",
+    "definition": "天然自然界是本源；人化自然界是人感知、观察、设想、推测的自然界；人工自然界位于人化自然界之中，是人类运用科技创造的系统自然界。",
+    "distinction": "包含关系：人工自然界 ⊂ 人化自然界，二者皆来源于天然自然界，三者交换物质能量信息协同演化。",
+    "related_knowledge": [
+      "K01-008"
+    ]
+  },
+  {
+    "id": "T017",
+    "term": "人工自然观",
+    "en_or_alias": "View of Artificial Nature",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "42-47",
+    "category": "当代形态",
+    "definition": "以现代科技为基础概括人工自然界存在与螺旋演化（自复制、自催化、自反馈）规律的自然观，倡导创建生态型人工自然界。",
+    "distinction": "具主体性、能动性、价值性三大特征；在三大当代形态中提供“认识论前提”。",
+    "related_knowledge": [
+      "K01-008",
+      "K01-010"
+    ]
+  },
+  {
+    "id": "T018",
+    "term": "“人机物”三元融合",
+    "en_or_alias": "Human-Cyber-Physical Integration",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "45",
+    "category": "时代技术",
+    "definition": "大数据、云计算、移动互联网同机器人与智能制造深度融合开启的万物智能互联时代，推动新质生产力与人工自然界演进。",
+    "distinction": "2025版第一章人工自然观技术基础中的重要新时代提法。",
+    "related_knowledge": [
+      "K01-008",
+      "K01-016"
+    ]
+  },
+  {
+    "id": "T019",
+    "term": "生态自然观",
+    "en_or_alias": "Ecological View of Nature",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "47-55",
+    "category": "当代形态",
+    "definition": "以生态学为基础，强调生态自然界整体多样性与人与自然生命共同体和谐共生的自然观，习近平生态文明思想是其最新理论形态。",
+    "distinction": "具全球性、批判性、和谐性三大特征；在三大当代形态中指明发展方向目标并引领系统与人工自然观。",
+    "related_knowledge": [
+      "K01-009",
+      "K01-010"
+    ]
+  },
+  {
+    "id": "T020",
+    "term": "习近平生态文明思想",
+    "en_or_alias": "Xi Jinping Thought on Ecological Civilization",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "47-55",
+    "category": "时代思想",
+    "definition": "生态自然观最新理论形态，集中体现为“十个坚持”，阐明人与自然、绿水青山与金山银山、环境与民生、全球共同责任四大关系。",
+    "distinction": "既继承创新马克思主义自然观生态观，又吸收发展中华优秀传统生态文化。",
+    "related_knowledge": [
+      "K01-009"
+    ]
+  },
+  {
+    "id": "T021",
+    "term": "五大生态文明体系",
+    "en_or_alias": "Five Systems of Ecological Civilization",
+    "chapter": 1,
+    "section": "1.2",
+    "book_pages": "54",
+    "category": "制度建设",
+    "definition": "生态文化体系、生态经济体系（产业生态化与生态产业化）、目标责任体系、生态文明制度体系、生态安全体系。",
+    "distinction": "建设人与自然和谐共生现代化的系统制度框架。",
+    "related_knowledge": [
+      "K01-009",
+      "K01-017"
+    ]
+  },
+  {
+    "id": "T022",
+    "term": "一般生产力与直接生产力",
+    "en_or_alias": "General vs Direct Productive Forces",
+    "chapter": 2,
+    "section": "2.1",
+    "book_pages": "60-61,69,71",
+    "category": "核心辨析",
+    "definition": "科学是以知识形态存在的一般社会生产力，须经机器与工艺技术中介转化为直接/现实生产力；技术属于直接生产力。",
+    "distinction": "考试高频辨析：不可笼统把科学说成无需中介的直接物质生产力。",
+    "related_knowledge": [
+      "K02-002",
+      "K02-003",
+      "K02-004"
+    ]
+  },
+  {
+    "id": "T023",
+    "term": "工艺学",
+    "en_or_alias": "Technology / Craftsmanship (Marx)",
+    "chapter": 2,
+    "section": "2.1",
+    "book_pages": "59,70",
+    "category": "经典范畴",
+    "definition": "马克思用来指称揭示“人对自然的能动关系、人的生活的直接生产过程，从而人的社会生活关系和由此产生的精神观念的直接生产过程”的学问。",
+    "distinction": "体现马克思主义从社会实践与生产关系而非纯硬件视角把握技术本质。",
+    "related_knowledge": [
+      "K02-002",
+      "K02-004"
+    ]
+  },
+  {
+    "id": "T024",
+    "term": "科学分类两原则",
+    "en_or_alias": "Objectivity and Developmental Principles",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "60,72",
+    "category": "分类原则",
+    "definition": "恩格斯依据物质运动形式内在序列与转化提出的科学分类原则：客观性原则与发展性原则。",
+    "distinction": "区别于培根仅按主观思维方式（记忆/想象/理智）的分类。",
+    "related_knowledge": [
+      "K02-005",
+      "K02-008"
+    ]
+  },
+  {
+    "id": "T025",
+    "term": "科学的四重属性与三大特征",
+    "en_or_alias": "Four Dimensions & Three Features of Science",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "68-69",
+    "category": "核心概念",
+    "definition": "四重属性：知识体系、认识活动、社会建制、文化现象；三大特征：客观性和实证性、探索性和创造性、通用性和共享性。",
+    "distinction": "全面把握科学须四维并举，避免将其简化为静态书本命题集合。",
+    "related_knowledge": [
+      "K02-003"
+    ]
+  },
+  {
+    "id": "T026",
+    "term": "基础研究三导向",
+    "en_or_alias": "Three Orientations of Basic Research",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "75",
+    "category": "2025新版",
+    "definition": "有组织推进战略导向的体系化基础研究、前沿导向的探索性基础研究、市场导向的应用性基础研究。",
+    "distinction": "体现自由探索与应用牵引相结合的新时代基础研究布局。",
+    "related_knowledge": [
+      "K02-003",
+      "K02-005"
+    ]
+  },
+  {
+    "id": "T027",
+    "term": "技术的五对辩证统一",
+    "en_or_alias": "Five Dialectical Unities of Technology",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "71",
+    "category": "核心概念",
+    "definition": "自然性与社会性、物质性与精神性、中立性与价值性、主体性与客体性、跃迁性与累积性的统一。",
+    "distinction": "破解单向度“技术价值中立论”或极端“技术决定论”的马克思主义标准表述。",
+    "related_knowledge": [
+      "K02-004"
+    ]
+  },
+  {
+    "id": "T028",
+    "term": "器官投影说",
+    "en_or_alias": "Organ Projection Theory (Ernst Kapp)",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "70",
+    "category": "西方技术哲学",
+    "definition": "欧美工程学路向代表人物卡普提出的技术本质观，认为技术工具是人体器官功能向外的延伸与投影。",
+    "distinction": "与马克思“劳动资料延长人的自然肢体”有相通点，但欠缺社会生产关系维度。",
+    "related_knowledge": [
+      "K02-004"
+    ]
+  },
+  {
+    "id": "T029",
+    "term": "科技成果“三级跳”",
+    "en_or_alias": "Three Leaps of Sci-Tech Achievement",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "74",
+    "category": "中国化概念",
+    "definition": "习近平概括的科技成果实现创新价值的完整链条：科学研究 → 实验开发 → 推广应用，须与国家需要、人民要求、市场需求结合。",
+    "distinction": "与钱学森“基础科学—技术科学—工程技术”三层次相互映照。",
+    "related_knowledge": [
+      "K02-005",
+      "K02-013"
+    ]
+  },
+  {
+    "id": "T030",
+    "term": "现代科学体系结构",
+    "en_or_alias": "Structure of Modern Science",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "74-75",
+    "category": "体系结构",
+    "definition": "由学科结构（基础科学、技术科学、工程科学）与知识结构（科学事实、科学概念、科学定律、科学假说、科学理论）立体交织而成。",
+    "distinction": "学科结构是立体架构，知识结构各要素渗透其中。",
+    "related_knowledge": [
+      "K02-005",
+      "K02-012"
+    ]
+  },
+  {
+    "id": "T031",
+    "term": "现代技术体系结构",
+    "en_or_alias": "Structure of Modern Technology",
+    "chapter": 2,
+    "section": "2.2",
+    "book_pages": "75-76",
+    "category": "体系结构",
+    "definition": "由门类结构（实验技术、基本技术、产业技术）与形态结构（经验形态、实体形态、知识形态）立体交织而成。",
+    "distinction": "二十届三中全会另强调关键共性、前沿引领、现代工程、颠覆性四类技术创新。",
+    "related_knowledge": [
+      "K02-005"
+    ]
+  },
+  {
+    "id": "T032",
+    "term": "逻辑实证主义线性积累模式",
+    "en_or_alias": "Logical Positivist Cumulative Model",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "67,78-79",
+    "category": "科学哲学",
+    "definition": "按证实原则与归纳法建立的科学知识直线累加增长模式。",
+    "distinction": "根本缺陷：忽视科学发展中的革命性飞跃环节，无法解释颠覆传统的新理论诞生。",
+    "related_knowledge": [
+      "K02-006",
+      "K02-009"
+    ]
+  },
+  {
+    "id": "T033",
+    "term": "波普尔证伪主义",
+    "en_or_alias": "Popper's Falsificationism",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "67,78",
+    "category": "科学哲学",
+    "definition": "以“可证伪性”为科学划界标准，认为科学通过“猜想与反驳”、不断否定旧理论创造新理论而发展（P1→TT→EE→P2）。",
+    "distinction": "凸显科学批判性与试错精神，但忽视辅助假说保护带与常规科学积累及社会实践根基。",
+    "related_knowledge": [
+      "K02-006",
+      "K02-009"
+    ]
+  },
+  {
+    "id": "T034",
+    "term": "库恩范式与科学革命",
+    "en_or_alias": "Kuhn's Paradigm & Scientific Revolution",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "67,78",
+    "category": "科学哲学",
+    "definition": "历史主义代表库恩认为科学以“范式”转换为枢纽，经历前科学→常规科学（积累）→反常与危机→科学革命（范式转换）→新常规科学的动态过程。",
+    "distinction": "兼具积累与革命综合视角，但“不可通约性”易滑向相对主义。",
+    "related_knowledge": [
+      "K02-006",
+      "K02-009"
+    ]
+  },
+  {
+    "id": "T035",
+    "term": "拉卡托斯科学研究纲领",
+    "en_or_alias": "Lakatos's Research Programme",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "67,79",
+    "category": "科学哲学",
+    "definition": "精致证伪主义代表，由不可轻易证伪的“硬核”、承受反常检验可调整的“保护带”以及正/反启发法两条规则构成。",
+    "distinction": "试图调和波普尔理性批判与库恩历史韧性，区分进步与退化研究纲领。",
+    "related_knowledge": [
+      "K02-006",
+      "K02-009"
+    ]
+  },
+  {
+    "id": "T036",
+    "term": "武谷三男“三阶段论”",
+    "en_or_alias": "Taketani's Three-Stage Theory",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "79",
+    "category": "日本科学论",
+    "definition": "结合物理学史与自然辩证法提出科学认识历经现象论阶段→实体论阶段→本质论阶段，试图统一科学发展过程与认识活动。",
+    "distinction": "是日本早期自然辩证法重要成果，但属传统认识方法，需结合现代复杂科学完善。",
+    "related_knowledge": [
+      "K02-006"
+    ]
+  },
+  {
+    "id": "T037",
+    "term": "科学发展三大规律",
+    "en_or_alias": "Three Laws of Scientific Development",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "79-80",
+    "category": "核心原理",
+    "definition": "纵向：渐进（进化）与飞跃（革命）统一；横向：分化与综合统一；总体趋势：继承（量变）与创新（质变）统一。",
+    "distinction": "马克思主义科学发展观的完整概括。",
+    "related_knowledge": [
+      "K02-006"
+    ]
+  },
+  {
+    "id": "T038",
+    "term": "技术自主论",
+    "en_or_alias": "Technological Autonomy (Ellul / Winner)",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "70,73,81-82",
+    "category": "技术哲学",
+    "definition": "埃吕尔、温纳主张技术是自我决定、自我推进、引发社会变革且自动选择人的自主力量，人面对技术丧失自主性。",
+    "distinction": "属技术发展动力一端极端，忽视人类实践能动性与社会制度建构作用。",
+    "related_knowledge": [
+      "K02-007"
+    ]
+  },
+  {
+    "id": "T039",
+    "term": "社会建构论（SCOT）",
+    "en_or_alias": "Social Construction of Technology (Bijker / Pinch)",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "82",
+    "category": "技术哲学",
+    "definition": "比克、平齐提出，把技术视为社会系统，核心方法论原则为技术设计“待确定”原则、人工物解释灵活性原则与对称性原则。",
+    "distinction": "属技术发展动力另一极端，低估自然规律约束与技术内在逻辑；实际技术与社会相互建构。",
+    "related_knowledge": [
+      "K02-007"
+    ]
+  },
+  {
+    "id": "T040",
+    "term": "技术发展三大动力",
+    "en_or_alias": "Three Driving Forces of Technology",
+    "chapter": 2,
+    "section": "2.3",
+    "book_pages": "82-84",
+    "category": "核心原理",
+    "definition": "基本动力：社会需求与技术发展水平的矛盾；直接动力：技术目的与技术手段的矛盾；重要推动力：科学技术的交叉融合。",
+    "distinction": "切忌把“基本动力”和“直接动力”颠倒混写。",
+    "related_knowledge": [
+      "K02-007"
+    ]
+  },
+  {
+    "id": "T041",
+    "term": "问题意识与问题导向",
+    "en_or_alias": "Problem Awareness and Problem Orientation",
+    "chapter": 3,
+    "section": "3.1",
+    "book_pages": "87-88",
+    "category": "辩证方法",
+    "definition": "科学研究从问题出发，抓最紧急紧迫问题与卡点堵点痛点难点，并将问题意识与把握机遇相结合。",
+    "distinction": "“理论创新只能从问题开始”，是辩证思维首要考虑的基点。",
+    "related_knowledge": [
+      "K03-001"
+    ]
+  },
+  {
+    "id": "T042",
+    "term": "分析与综合",
+    "en_or_alias": "Analysis and Synthesis",
+    "chapter": 3,
+    "section": "3.1",
+    "book_pages": "88-89",
+    "category": "辩证方法",
+    "definition": "分析在思维中把对象分解为部分属性阶段分别研究，综合按内在联系有机统一为整体；“分析是研究，综合是创造”。",
+    "distinction": "二者相互渗透转化，没有分析的综合不是深刻的综合。",
+    "related_knowledge": [
+      "K03-002"
+    ]
+  },
+  {
+    "id": "T043",
+    "term": "归纳与演绎",
+    "en_or_alias": "Induction and Deduction",
+    "chapter": 3,
+    "section": "3.1",
+    "book_pages": "89-90",
+    "category": "辩证方法",
+    "definition": "归纳从个别到一般（或然性，存“归纳问题”）；演绎从一般前提推个别结论（前提与推理正确则必然，但本身不增新经验）；二者互补转化。",
+    "distinction": "归纳是演绎基础，演绎为归纳定方向和合理性。",
+    "related_knowledge": [
+      "K03-002"
+    ]
+  },
+  {
+    "id": "T044",
+    "term": "感性具体与理性具体",
+    "en_or_alias": "Sensory Concrete vs Rational Concrete",
+    "chapter": 3,
+    "section": "3.1",
+    "book_pages": "91-92",
+    "category": "辩证方法",
+    "definition": "感性具体是面对客观事物获得的感性表象；理性具体是反映事物本质规定、与科学实践结合的理论内容。",
+    "distinction": "从抽象到具体经历“感性具体→思维抽象→理性具体”两次飞跃，不是退回原始表象。",
+    "related_knowledge": [
+      "K03-003"
+    ]
+  },
+  {
+    "id": "T045",
+    "term": "历史与逻辑的统一",
+    "en_or_alias": "Unity of History and Logic",
+    "chapter": 3,
+    "section": "3.1",
+    "book_pages": "92-94",
+    "category": "辩证方法",
+    "definition": "思维的逻辑进程既与客观历史进程相统一（历史起点即逻辑起点），又与思维历史进程相统一（以概括形式再现思维历史发展）。",
+    "distinction": "绝非按编年史机械复述，而是剔除偶然枝节揭示历史必然逻辑。",
+    "related_knowledge": [
+      "K03-003"
+    ]
+  },
+  {
+    "id": "T046",
+    "term": "收敛思维与发散思维",
+    "en_or_alias": "Convergent vs Divergent Thinking",
+    "chapter": 3,
+    "section": "3.2",
+    "book_pages": "96-97",
+    "category": "创新思维",
+    "definition": "收敛（聚合/求同/集中）思维集中于同一方向求结果；发散（放射/求异/扩散）思维沿多途径探求多种答案。",
+    "distinction": "只发散不收敛劳而无功，只收敛不发散难有创造；须在二者间保持辩证张力。",
+    "related_knowledge": [
+      "K03-004"
+    ]
+  },
+  {
+    "id": "T047",
+    "term": "类比推理",
+    "en_or_alias": "Analogical Reasoning",
+    "chapter": 3,
+    "section": "3.2",
+    "book_pages": "98",
+    "category": "创新思维",
+    "definition": "根据两类对象在某些方面的类似或同一，推断它们在其他方面也可能类似或同一的或然性逻辑思维方法。",
+    "distinction": "常是从已知跨越到未知的桥梁，但结论非必然，须经检验。",
+    "related_knowledge": [
+      "K03-004",
+      "K03-012"
+    ]
+  },
+  {
+    "id": "T048",
+    "term": "直觉与顿悟",
+    "en_or_alias": "Intuition and Insight/Epiphany",
+    "chapter": 3,
+    "section": "3.2",
+    "book_pages": "99",
+    "category": "非逻辑思维",
+    "definition": "直觉是不受意志控制、基于职业阅历知识本能的直接迅捷或然性思维；顿悟是长期思考后突然豁然开朗的突发诱发偶然性状态。",
+    "distinction": "均非凭空玄学，需前期逻辑思考与知识沉淀作铺垫。",
+    "related_knowledge": [
+      "K03-004"
+    ]
+  },
+  {
+    "id": "T049",
+    "term": "批判性思维",
+    "en_or_alias": "Critical Thinking",
+    "chapter": 3,
+    "section": "3.2",
+    "book_pages": "96,99-100",
+    "category": "创新思维",
+    "definition": "以负责任态度质疑和评估思考过程与结果，核心技巧是提出探索性问题、识别避免谬误，与创造性思维在创新中互补。",
+    "distinction": "重在经实践和逻辑检验审视隐藏前提，不是无端否定。",
+    "related_knowledge": [
+      "K03-005"
+    ]
+  },
+  {
+    "id": "T050",
+    "term": "移植、学科交叉与跨学科方法",
+    "en_or_alias": "Transplantation, Interdisciplinary & Transdisciplinary",
+    "chapter": 3,
+    "section": "3.2",
+    "book_pages": "100-101",
+    "category": "创新方法",
+    "definition": "移植含概念/对象/方法技术移植；学科交叉是从两门以上学科视角对比研究同一对象；跨学科（多维融贯）是跨越学科界限多学科协作融合共解难题。",
+    "distinction": "回应科研“极宏观、极微观、极端条件、极综合交叉”趋势。",
+    "related_knowledge": [
+      "K03-005"
+    ]
+  },
+  {
+    "id": "T051",
+    "term": "数学实验方法",
+    "en_or_alias": "Mathematical Experiment Method",
+    "chapter": 3,
+    "section": "3.3",
+    "book_pages": "104",
+    "category": "数学方法",
+    "definition": "把计算机技术与数学方法结合，在计算机上以数学方法设计实现的理想实验，是一种理想化的数学实践。",
+    "distinction": "扩展了传统物理实验概念，但不完全替代现实物理实验检验。",
+    "related_knowledge": [
+      "K03-006"
+    ]
+  },
+  {
+    "id": "T052",
+    "term": "硬系统与软系统方法论",
+    "en_or_alias": "Hard vs Soft Systems Methodology",
+    "chapter": 3,
+    "section": "3.3",
+    "book_pages": "105",
+    "category": "系统方法",
+    "definition": "硬系统用于问题与任务范围完全确定、可用技术手段操作的工程科研问题；软系统用于现实人类活动中难以精确定义的软问题，经现实与模型对应求满意解。",
+    "distinction": "软系统并非“软件开发方法”，而是针对含复杂人因与价值冲突的模糊问题。",
+    "related_knowledge": [
+      "K03-006"
+    ]
+  },
+  {
+    "id": "T053",
+    "term": "复杂性方法六特性",
+    "en_or_alias": "Six Characteristics of Complexity Method",
+    "chapter": 3,
+    "section": "3.3",
+    "book_pages": "107-108",
+    "category": "系统方法",
+    "definition": "自组织性、多样性、融贯性、整体性、协同性、相关性；综合定性定量、微观宏观、还原论与整体论，大数据方法是其一种。",
+    "distinction": "不是简单抛弃还原论，而是在更高层次将还原与整体、定性与定量结合。",
+    "related_knowledge": [
+      "K03-007"
+    ]
+  },
+  {
+    "id": "T054",
+    "term": "战略性思维与顶层设计",
+    "en_or_alias": "Strategic Thinking and Top-Level Design",
+    "chapter": 3,
+    "section": "3.3",
+    "book_pages": "108-111",
+    "category": "2025新版",
+    "definition": "高瞻远瞩、统揽全局、把握总体趋势方向的思维方法，与具体操作的战术性思维辩证统一；顶层设计是在深入调研基础上自上而下解决深层矛盾的战略方法论。",
+    "distinction": "须坚持“操其要于上”与“分其详于下”相统一。",
+    "related_knowledge": [
+      "K03-008",
+      "K03-011"
+    ]
+  },
+  {
+    "id": "T055",
+    "term": "观察渗透理论",
+    "en_or_alias": "Theory-Ladenness of Observation",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "113",
+    "category": "科学实践",
+    "definition": "科学哲学命题，指出观察并非绝对中性无预设，而是受观察者背景理论、概念框架与仪器原理渗透制约；打破了逻辑实证主义观察中性论。",
+    "distinction": "马克思主义吸取其合理成分同时吸收“实验有自己独立生命”观点，强调观察实验与理论双向互动且实验具更基础地位。",
+    "related_knowledge": [
+      "K03-009"
+    ]
+  },
+  {
+    "id": "T056",
+    "term": "科学仪器三大功能",
+    "en_or_alias": "Scientific Instruments",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "113-114",
+    "category": "科学实践",
+    "definition": "科学仪器、工具和设备是科学技术发展的“倍增器”“指示剂”和“先行官”。",
+    "distinction": "体现马克思主义高度重视物质性劳动资料和实验手段的实践观点。",
+    "related_knowledge": [
+      "K03-009"
+    ]
+  },
+  {
+    "id": "T057",
+    "term": "科学实验室四大作用",
+    "en_or_alias": "Four Roles of Scientific Laboratory",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "114-115",
+    "category": "科学实践",
+    "definition": "建构特定微观人工世界、隔离和突出研究对象、操纵和介入（重在“做”而非仅“看”）、全程追踪控制微观世界。",
+    "distinction": "揭示科学实验与人工自然的深刻关联。",
+    "related_knowledge": [
+      "K03-009"
+    ]
+  },
+  {
+    "id": "T058",
+    "term": "技术思维五大特点",
+    "en_or_alias": "Five Features of Technological Thinking",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "115",
+    "category": "技术方法",
+    "definition": "相对科学思维，技术思维重可行性、重价值性、具限制性、是联通理论与实际的“顶天立地”两极联系思维、也是系统协同思维。",
+    "distinction": "工程师开展工程设计决策的核心思维标尺。",
+    "related_knowledge": [
+      "K03-010"
+    ]
+  },
+  {
+    "id": "T059",
+    "term": "TRIZ理论",
+    "en_or_alias": "Theory of Inventive Problem Solving",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "116-117",
+    "category": "技术发明",
+    "definition": "苏联发明家阿奇舒勒研究10万份专利提炼出的发明问题解决理论，含40种基本措施和53种成对/成组措施。",
+    "distinction": "其精髓仍离不开辩证思维（化解技术矛盾）与生活实践。",
+    "related_knowledge": [
+      "K03-010",
+      "K03-014"
+    ]
+  },
+  {
+    "id": "T060",
+    "term": "技术评估",
+    "en_or_alias": "Technology Assessment",
+    "chapter": 3,
+    "section": "3.4",
+    "book_pages": "118",
+    "category": "技术活动",
+    "definition": "对技术系统、活动、项目或政策可能产生的作用效果与影响进行综合测算评价，以实现负面最小、正面最大。",
+    "distinction": "按机构分内部/外部评估，按时间分前期/中期/后期/事后评估。",
+    "related_knowledge": [
+      "K03-010",
+      "K03-014"
+    ]
+  },
+  {
+    "id": "T061",
+    "term": "新质生产力",
+    "en_or_alias": "New Quality Productive Forces",
+    "chapter": 4,
+    "section": "4.1",
+    "book_pages": "70,122,191",
+    "category": "2025新版",
+    "definition": "以高技术、高效能、高质量为特征的先进生产力，由科技创新催生，需健全因地制宜发展新质生产力体制机制并畅通教育科技人才循环。",
+    "distinction": "贯穿2025版第二、四、五章的时代核心术语。",
+    "related_knowledge": [
+      "K02-003",
+      "K04-001",
+      "K05-012"
+    ]
+  },
+  {
+    "id": "T062",
+    "term": "科学技术异化",
+    "en_or_alias": "Alienation of Science and Technology",
+    "chapter": 4,
+    "section": "4.1",
+    "book_pages": "63-64,126-128",
+    "category": "社会批判",
+    "definition": "在资本主义条件下，本应减轻劳动、造福人类的科技沦为资本剥削压迫工人、奴役自然的异己敌对力量。",
+    "distinction": "马克思指出根源在资本主义生产关系和资本逻辑，而非科技本身（区别于法兰克福学派滑向反技术本身）。",
+    "related_knowledge": [
+      "K04-002"
+    ]
+  },
+  {
+    "id": "T063",
+    "term": "工具理性与价值理性",
+    "en_or_alias": "Instrumental vs Value Rationality (Weber / Frankfurt)",
+    "chapter": 4,
+    "section": "4.1",
+    "book_pages": "127-128",
+    "category": "社会批判",
+    "definition": "马克斯·韦伯区分追求手段效率的工具理性与追求终极善恶意义的价值理性；法兰克福学派批判发达资本主义下工具理性僭越压倒价值理性，造就“单向度的人”。",
+    "distinction": "有深刻批判视角，但须回到历史唯物主义制度根源才能真正克服异化。",
+    "related_knowledge": [
+      "K04-002"
+    ]
+  },
+  {
+    "id": "T064",
+    "term": "科学技术的社会建制",
+    "en_or_alias": "Social Institutionalization of S&T",
+    "chapter": 4,
+    "section": "4.2",
+    "book_pages": "128-131",
+    "category": "社会运行",
+    "definition": "科技事业成为独立社会部门和职业部类的制度化过程，含组织机构、社会体制、活动机制、行为规范四要素。",
+    "distinction": "当代呈现国家计划指导、产学研三螺旋/企业主导融合、有机连带与AI网络化交流（e-科学、DeepSeek）趋势。",
+    "related_knowledge": [
+      "K04-003"
+    ]
+  },
+  {
+    "id": "T065",
+    "term": "“机械连带”与“有机连带”",
+    "en_or_alias": "Mechanical vs Organic Solidarity in Research",
+    "chapter": 4,
+    "section": "4.2",
+    "book_pages": "131",
+    "category": "科研组织",
+    "definition": "科学共同体协作模式由同质松散的“机械连带”向分工互补、跨学科跨地域深度协同的“有机连带”演进。",
+    "distinction": "有机连带往往催生机械连带无法预见的原始创新与重大技术突破。",
+    "related_knowledge": [
+      "K04-003"
+    ]
+  },
+  {
+    "id": "T066",
+    "term": "李约瑟难题",
+    "en_or_alias": "Needham Question",
+    "chapter": 4,
+    "section": "4.2",
+    "book_pages": "134",
+    "category": "科技史与文化",
+    "definition": "中国古代对人类科技发展作出众多伟大贡献，但为何近代科学和工业革命没有在近代中国发生的历史之问。",
+    "distinction": "教材强调需深入诉诸中国古代传统文化与社会文化环境等多维分析，启示当代营造优良创新文化。",
+    "related_knowledge": [
+      "K04-004"
+    ]
+  },
+  {
+    "id": "T067",
+    "term": "默顿科学规范“四原则”",
+    "en_or_alias": "Mertonian Norms (CUDOS)",
+    "chapter": 4,
+    "section": "4.2",
+    "book_pages": "136",
+    "category": "科学社会学",
+    "definition": "1942年默顿概括的科学共同体精神气质：普遍主义（Universalism）、公有主义（Communism）、无私利性（Disinterestedness）、有条理的怀疑主义（Organized Skepticism）。",
+    "distinction": "在大科学/后学院科学“不发表便出局”“马太效应”下面临挑战，须配套科研诚信制度。",
+    "related_knowledge": [
+      "K04-005",
+      "K04-010"
+    ]
+  },
+  {
+    "id": "T068",
+    "term": "工程师四大伦理原则",
+    "en_or_alias": "Four Ethical Principles for Engineers",
+    "chapter": 4,
+    "section": "4.2",
+    "book_pages": "137",
+    "category": "工程伦理",
+    "definition": "（1）一切为了公众安全、健康和福祉；（2）尊重环境，友善对待环境和其他生命；（3）诚实公平；（4）维护和增强职业的荣誉、正直和尊严。",
+    "distinction": "技术共同体负责任创新的职业底线，须承担对社会、专业、雇主、同事及环境的特别责任。",
+    "related_knowledge": [
+      "K04-005"
+    ]
+  },
+  {
+    "id": "T069",
+    "term": "“两种文化”",
+    "en_or_alias": "The Two Cultures (C. P. Snow)",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "140-141",
+    "category": "科技与人文",
+    "definition": "英国学者斯诺指出的科学文化与人文文化之间的分歧与冲突；科技文化决定创新力度与强度（求真），人文文化决定创新高度与温度（求善求美）。",
+    "distinction": "协调之道是承认各自功能、加强对话、防止科学僭越与技术理性（“技术-经济人”）遮蔽人的意义。",
+    "related_knowledge": [
+      "K04-006"
+    ]
+  },
+  {
+    "id": "T070",
+    "term": "科学主义与反科学主义",
+    "en_or_alias": "Scientism vs Anti-Scientism",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "143",
+    "category": "核心辨析",
+    "definition": "科学主义是科技万能论/乐观论，试图用科学标准裁决人类一切价值信仰；反科学主义是对科学主义的反思批判。",
+    "distinction": "关键红线：要批判科学主义，但绝不能由“反科学主义”走向否定科学真理性的极端“反科学”（如强纲领SSK）。",
+    "related_knowledge": [
+      "K04-006"
+    ]
+  },
+  {
+    "id": "T071",
+    "term": "技术价值中立论 vs 技术价值负荷论",
+    "en_or_alias": "Value-Neutrality vs Value-Ladenness of Tech",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "71,144-145",
+    "category": "核心辨析",
+    "definition": "技术中性（工具）论认为技术只是无善恶的纯工具，好坏全看使用者；技术价值负荷论/技术建构论指出技术在设计目标、原理选择与应用中已内嵌政治经济伦理价值。",
+    "distinction": "马克思主义辩证立场：技术是中立性与价值性的统一（p.71），在环境与治理中须破除天真技术中性论（p.144-145），推动环境技术创新与制度引导。",
+    "related_knowledge": [
+      "K02-004",
+      "K04-007"
+    ]
+  },
+  {
+    "id": "T072",
+    "term": "环境技术创新",
+    "en_or_alias": "Environmental Technology Innovation",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "145",
+    "category": "生态治理",
+    "definition": "含末端治理技术、清洁生产技术、生态化技术、低碳技术等，将传统单一经济效益目标转为经济、环境、社会效益相统一的多目标体系。",
+    "distinction": "与“让科学回归自然”及社会制度变革共同构成解决环境问题的三大支柱。",
+    "related_knowledge": [
+      "K04-007"
+    ]
+  },
+  {
+    "id": "T073",
+    "term": "科学例外论",
+    "en_or_alias": "Scientific Exceptionalism",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "148-149",
+    "category": "风险治理",
+    "definition": "主张科学享有特殊地位、科技政策应完全交由专家排他决策的错误观点，含知识论、柏拉图式、社会学、经济学四种例外论。",
+    "distinction": "四维度均不成立，必须打破专家垄断，引入公众参与和政府民主科学决策。",
+    "related_knowledge": [
+      "K04-008"
+    ]
+  },
+  {
+    "id": "T074",
+    "term": "政策选择的诚实代理人",
+    "en_or_alias": "Honest Broker of Policy Alternatives (Pielke)",
+    "chapter": 4,
+    "section": "4.3",
+    "book_pages": "149-150",
+    "category": "风险治理",
+    "definition": "小罗杰·皮尔克概括科学家参与政策的四种角色（纯粹科学家、科学仲裁者、观点辩护者、诚实代理人）之一，即清晰呈现多元可选政策方案及各自风险收益供民主抉择。",
+    "distinction": "教材明确提出：在科技风险评价与决策中，专家应更多扮演“政策选择的诚实代理人”。",
+    "related_knowledge": [
+      "K04-008"
+    ]
+  },
+  {
+    "id": "T075",
+    "term": "“代替论”与“实证论”",
+    "en_or_alias": "Substitutionism vs Positivism (Mao)",
+    "chapter": 5,
+    "section": "5.1",
+    "book_pages": "156-157",
+    "category": "哲学与科学",
+    "definition": "毛泽东批判的两种错误倾向：“代替论”夸大哲学指导作用，企图用一般哲学原理直接推演具体科学结论；“实证论”否认哲学指导作用。",
+    "distinction": "呼应结束语“自然辩证法指导但不代替具体科学研究”原则。",
+    "related_knowledge": [
+      "K05-001",
+      "K06-001"
+    ]
+  },
+  {
+    "id": "T076",
+    "term": "技术革新与技术革命",
+    "en_or_alias": "Technological Innovation vs Revolution (Mao)",
+    "chapter": 5,
+    "section": "5.1",
+    "book_pages": "165",
+    "category": "核心辨析",
+    "definition": "毛泽东明确区分：每一具体技术改革称为技术革新；历史上重大技术变革（如蒸汽机、电力、原子能）称为技术革命。",
+    "distinction": "清晰界定了量变改进与质变跃迁在技术史上的称谓边界。",
+    "related_knowledge": [
+      "K05-002"
+    ]
+  },
+  {
+    "id": "T077",
+    "term": "科学技术是第一生产力",
+    "en_or_alias": "Science and Technology as Primary Productive Force",
+    "chapter": 5,
+    "section": "5.2",
+    "book_pages": "8,167,173",
+    "category": "时代命题",
+    "definition": "邓小平首提的当代马克思主义重大命题，江泽民进一步指出科技是先进生产力的集中体现和主要标志。",
+    "distinction": "与新时代“人才是第一资源、创新是第一动力”共同构成“三个第一”完整体系。",
+    "related_knowledge": [
+      "K05-003",
+      "K05-005"
+    ]
+  },
+  {
+    "id": "T078",
+    "term": "高水平科技自立自强",
+    "en_or_alias": "High-Level Sci-Tech Self-Reliance",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "184-185",
+    "category": "新时代战略",
+    "definition": "把科技命脉牢牢掌握在自己手中，提升发展独立性、自主性、安全性；通过原创攻关、国家战略科技力量、体制改革、开放生态与人才高地五路径实现。",
+    "distinction": "不是封闭排外，而是开放环境下的自主创新（自主创新是安身立命之本，开放合作是强本之基）。",
+    "related_knowledge": [
+      "K05-006",
+      "K05-009"
+    ]
+  },
+  {
+    "id": "T079",
+    "term": "国家战略科技力量",
+    "en_or_alias": "National Strategic Sci-Tech Forces",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "185",
+    "category": "创新体系",
+    "definition": "由国家实验室、国家科研机构、高水平研究型大学、科技领军企业四大主体构成，自觉履行高水平科技自立自强使命担当。",
+    "distinction": "与新型举国体制协同，推动力量、要素、人才“体系化、建制化、协同化”。",
+    "related_knowledge": [
+      "K05-006"
+    ]
+  },
+  {
+    "id": "T080",
+    "term": "“四链”深度融合",
+    "en_or_alias": "Deep Integration of Four Chains",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "183",
+    "category": "创新驱动",
+    "definition": "推动创新链、产业链、资金链、人才链深度融合，强化企业科技创新主体地位和企业主导的产学研深度融合。",
+    "distinction": "破解科技与经济“两张皮”的新时代系统方案。",
+    "related_knowledge": [
+      "K05-005"
+    ]
+  },
+  {
+    "id": "T081",
+    "term": "科普“两翼论”",
+    "en_or_alias": "Two Wings of Innovation (S&T Innovation & Popularization)",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "188",
+    "category": "科技文化",
+    "definition": "习近平提出“科技创新、科学普及是实现创新发展的两翼，要把科学普及放在与科技创新同等重要的位置”。",
+    "distinction": "夯实全民科学素质与创新文化基石。",
+    "related_knowledge": [
+      "K05-006"
+    ]
+  },
+  {
+    "id": "T082",
+    "term": "国家战略人才力量与破除“四唯”",
+    "en_or_alias": "Strategic Talent Forces & Breaking 'Four Onlys'",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "191,195",
+    "category": "人才战略",
+    "definition": "加快培养大师、战略科学家、一流科技领军人才和创新团队、青年科技人才、卓越工程师、大国工匠、高技能人才；破除唯论文、唯职称、唯学历、唯奖项及形式主义束缚。",
+    "distinction": "与“一体推进教育发展、科技创新、人才培养”协同落地。",
+    "related_knowledge": [
+      "K05-007"
+    ]
+  },
+  {
+    "id": "T083",
+    "term": "“四个面向”",
+    "en_or_alias": "Four Orientations of S&T",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "142,198",
+    "category": "价值导向",
+    "definition": "面向世界科技前沿、面向经济主战场、面向国家重大需求、面向人民生命健康。",
+    "distinction": "新时代科技攻关与基础研究应用牵引的根本方向坐标。",
+    "related_knowledge": [
+      "K05-008"
+    ]
+  },
+  {
+    "id": "T084",
+    "term": "生成式人工智能“向上向善”",
+    "en_or_alias": "Generative AI for Good",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "205",
+    "category": "2025新版",
+    "definition": "2025版新增科技伦理治理重点：完善生成式人工智能发展和管理机制，引导生成式人工智能“向上向善”，围绕AI、基因编辑、自动驾驶等加快立法。",
+    "distinction": "体现促进创新与防范风险相统一、高质量发展与高水平安全良性互动。",
+    "related_knowledge": [
+      "K05-009"
+    ]
+  },
+  {
+    "id": "T085",
+    "term": "中国的马克思主义科技观六大特征",
+    "en_or_alias": "Six Features of Chinese Marxist S&T View",
+    "chapter": 5,
+    "section": "5.3",
+    "book_pages": "207-208",
+    "category": "理论精髓",
+    "definition": "时代性、实践性、科学性、创新性、人本性、反思性（绪论p.5另突出自主性）。",
+    "distinction": "2025版在第五章末尾单列“反思性”，彰显科技伦理与科技向善的新时代高度。",
+    "related_knowledge": [
+      "K05-010"
+    ]
+  }
+]

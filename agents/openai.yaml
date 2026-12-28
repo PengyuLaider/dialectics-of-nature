@@ -1,0 +1,4 @@
+interface:
+  display_name: "自然辩证法概论"
+  short_description: "2025版马工程教材全章抽背、术语辨析、四步答疑与三套 Word 模拟卷"
+  default_prompt: "使用 $dialectics-of-nature 按 2025 版《自然辩证法概论》章节与页码核对题目，提供答疑、命题、评分或课堂讨论分析。"
