@@ -7,5 +7,5 @@
     "privacy_and_links": "OK (zero local paths, zero emails, zero broken links)"
   },
   "passed": true,
-  "python_version": "3.11.5"
+  "python_version": "3.7.8"
 }

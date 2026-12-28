@@ -165,7 +165,7 @@ def main():
     for path in SKILL_ROOT.rglob("*"):
         if not path.is_file():
             continue
-        if "__pycache__" in path.parts or path.suffix in (".sqlite3", ".pyc"):
+        if "__pycache__" in path.parts or path.suffix in (".sqlite3", ".pyc", ".jpg", ".jpeg", ".png", ".webp"):
             continue
         txt = path.read_text(encoding="utf-8-sig")
         if local_path_re.search(txt):

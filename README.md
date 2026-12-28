@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/cover-compact.jpg">
+  <img src="docs/assets/cover.jpg" alt="自然辩证法 · 2025年版课程答疑、辨析、命题与解析" width="100%">
+</picture>
+
 # 自然辩证法概论（2025年版）Skill
 
 面向高校硕士研究生和思政/工科教师的《自然辩证法概论（2025年版）》离线学习、答疑、命题与 Word 组卷 Skill（适配 Codex / Antigravity）。基于马克思主义理论研究和建设工程重点教材《自然辩证法概论（2025年版）》（第 4 版，高等教育出版社，2025 年 7 月，ISBN 978-7-04-065175-1），以全离线 SQLite + JSON 双轨知识库提供精准页码锚定、分级抽背、四步错解答疑、课堂研讨演练与真题风 Word 试卷一键导出。
