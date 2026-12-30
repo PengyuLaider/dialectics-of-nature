@@ -239,6 +239,28 @@ def cmd_get(args):
             print_json(k)
         return
 
+    if rid.startswith("QT"):
+        r = conn.execute("SELECT * FROM quotes WHERE UPPER(id)=?", (rid,)).fetchone()
+        if not r:
+            sys.exit("未找到引文：" + rid)
+        print_json({
+            "id": r["id"], "chapter": r["chapter"], "book_pages": r["book_pages"],
+            "speaker": r["speaker"], "quote": r["quote"], "source": r["source"],
+            "exam_usage": r["exam_usage"], "related_knowledge": jload(r["related_knowledge_json"]),
+        })
+        return
+
+    if rid.startswith("CMP"):
+        r = conn.execute("SELECT * FROM comparisons WHERE UPPER(id)=?", (rid,)).fetchone()
+        if not r:
+            sys.exit("未找到对比表：" + rid)
+        print_json({
+            "id": r["id"], "chapter": r["chapter"], "title": r["title"], "book_pages": r["book_pages"],
+            "columns": jload(r["columns_json"]), "rows": jload(r["rows_json"]),
+            "takeaway": r["takeaway"], "related_knowledge": jload(r["related_knowledge_json"]),
+        })
+        return
+
     if rid.startswith("Q") or rid.startswith("R"):
         r = conn.execute("SELECT * FROM questions WHERE UPPER(id)=?", (rid,)).fetchone()
         if not r:
@@ -328,7 +350,52 @@ def cmd_get(args):
             })
         return
 
-    sys.exit("不支持的编号前缀（支持 K/T/E/Q/R/TC/IQ）：" + rid)
+    sys.exit("不支持的编号前缀（支持 K/T/E/QT/CMP/Q/R/TC/IQ）：" + rid)
+
+
+def cmd_quotes(args):
+    conn = connect()
+    sql = "SELECT * FROM quotes"
+    params = []
+    if args.chapter is not None:
+        sql += " WHERE chapter=?"
+        params.append(args.chapter)
+    tokens = tokenize_query(args.query or "")
+    scored = []
+    for r in conn.execute(sql, params).fetchall():
+        hay = " ".join([r["id"], r["speaker"], r["quote"], r["source"], r["exam_usage"], r["book_pages"]])
+        sc = score_match(hay, tokens)
+        if sc > 0:
+            scored.append((sc, {
+                "id": r["id"], "chapter": r["chapter"], "book_pages": r["book_pages"],
+                "speaker": r["speaker"], "quote": r["quote"], "source": r["source"],
+                "exam_usage": r["exam_usage"], "related_knowledge": jload(r["related_knowledge_json"]),
+            }))
+    scored.sort(key=lambda x: (-x[0], x[1]["id"]))
+    print_json({"count": min(len(scored), args.limit), "quotes": [x[1] for x in scored[: args.limit]]})
+
+
+def cmd_compare(args):
+    conn = connect()
+    sql = "SELECT * FROM comparisons"
+    params = []
+    if args.chapter is not None:
+        sql += " WHERE chapter=?"
+        params.append(args.chapter)
+    tokens = tokenize_query(args.query or "")
+    scored = []
+    for r in conn.execute(sql, params).fetchall():
+        rows = jload(r["rows_json"])
+        hay = " ".join([r["id"], r["title"], r["takeaway"], " ".join(" ".join(row) for row in rows)])
+        sc = score_match(hay, tokens)
+        if sc > 0:
+            scored.append((sc, {
+                "id": r["id"], "chapter": r["chapter"], "title": r["title"], "book_pages": r["book_pages"],
+                "columns": jload(r["columns_json"]), "rows": rows,
+                "takeaway": r["takeaway"], "related_knowledge": jload(r["related_knowledge_json"]),
+            }))
+    scored.sort(key=lambda x: (-x[0], x[1]["id"]))
+    print_json({"count": min(len(scored), args.limit), "comparisons": [x[1] for x in scored[: args.limit]]})
 
 
 def cmd_terms(args):
@@ -378,6 +445,76 @@ def cmd_corrections(args):
             }))
     scored.sort(key=lambda x: (-x[0], x[1]["id"]))
     print_json({"count": min(len(scored), args.limit), "corrections": [x[1] for x in scored[: args.limit]]})
+
+
+def cmd_drill(args):
+    action = args.action
+    if not action or action == "知识抽背":
+        cmd_review(args)
+        return
+    conn = connect()
+    if action == "概念默写":
+        sql, params = "SELECT * FROM terms", []
+        if args.chapter is not None:
+            sql += " WHERE chapter=?"
+            params.append(args.chapter)
+        rows = conn.execute(sql + " ORDER BY id", params).fetchall()[: args.limit]
+        items = []
+        for r in rows:
+            obj = {"id": r["id"], "chapter": r["chapter"], "term": r["term"], "en_or_alias": r["en_or_alias"]}
+            if not args.student:
+                obj["definition"] = r["definition"]
+                obj["distinction"] = r["distinction"]
+                obj["book_pages"] = r["book_pages"]
+            items.append(obj)
+        print_json({"action": action, "count": len(items), "items": items})
+        return
+    if action == "辨析纠错":
+        sql, params = "SELECT * FROM corrections", []
+        if args.chapter is not None:
+            sql += " WHERE chapter=?"
+            params.append(args.chapter)
+        rows = conn.execute(sql + " ORDER BY id", params).fetchall()[: args.limit]
+        items = []
+        for r in rows:
+            obj = {"id": r["id"], "chapter": r["chapter"], "title": r["title"], "misconception": r["misconception"]}
+            if not args.student:
+                obj["correction"] = r["correction"]
+                obj["textbook_rule"] = r["textbook_rule"]
+            items.append(obj)
+        print_json({"action": action, "count": len(items), "items": items})
+        return
+    if action in ("思考题", "讨论专题"):
+        use_val = "textbook_reflection" if action == "思考题" else "practice"
+        clauses, params = ["use=?"], [use_val]
+        if args.chapter is not None:
+            clauses.append("chapter=?")
+            params.append(args.chapter)
+        rows = conn.execute("SELECT * FROM questions WHERE " + " AND ".join(clauses) + " ORDER BY id", params).fetchall()[: args.limit]
+        items = []
+        for r in rows:
+            q = row_to_question(r)
+            if args.student:
+                items.append({"id": q["id"], "chapter": q["chapter"], "kind": q["kind"], "points": q["points"], "prompt": q["prompt"]})
+            else:
+                items.append(q)
+        print_json({"action": action, "count": len(items), "items": items})
+        return
+    if action == "口试演练":
+        sql, params = "SELECT * FROM interview_qa", []
+        if args.chapter is not None:
+            sql += " WHERE chapter=?"
+            params.append(args.chapter)
+        rows = conn.execute(sql + " ORDER BY id", params).fetchall()[: args.limit]
+        items = []
+        for r in rows:
+            obj = {"id": r["id"], "lang": r["lang"], "chapter": r["chapter"], "topic": r["topic"], "question": r["question"]}
+            if not args.student:
+                obj["oral_answer"] = r["oral_answer"]
+                obj["key_points"] = jload(r["key_points_json"])
+            items.append(obj)
+        print_json({"action": action, "count": len(items), "items": items})
+        return
 
 
 def cmd_review(args):
@@ -748,17 +885,40 @@ def build_parser():
     sp.add_argument("--limit", type=int, default=8)
     sp.set_defaults(func=cmd_corrections)
 
-    for name in ("review", "drill"):
-        sp = sub.add_parser(name, help="分节抽背、分级自测与变条件追问")
-        sp.add_argument("--id", type=str, default=None)
-        sp.add_argument("--chapter", type=int, default=None)
-        sp.add_argument("--section", type=str, default=None)
-        sp.add_argument("--level", type=str, default=None, choices=["必背", "核心掌握", "理解"])
-        sp.add_argument("--student", action="store_true")
-        sp.add_argument("--follow", action="store_true")
-        sp.add_argument("--follow-only", action="store_true")
-        sp.add_argument("--limit", type=int, default=5)
-        sp.set_defaults(func=cmd_review)
+    sp = sub.add_parser("quotes", help="按人物/关键词/章节查 2025 版原书权威引文")
+    sp.add_argument("query", nargs="?", default="")
+    sp.add_argument("--chapter", type=int, default=None)
+    sp.add_argument("--limit", type=int, default=8)
+    sp.set_defaults(func=cmd_quotes)
+
+    sp = sub.add_parser("compare", help="查 10 大高频横向对比表")
+    sp.add_argument("query", nargs="?", default="")
+    sp.add_argument("--chapter", type=int, default=None)
+    sp.add_argument("--limit", type=int, default=5)
+    sp.set_defaults(func=cmd_compare)
+
+    sp = sub.add_parser("review", help="分节抽背、分级自测与变条件追问")
+    sp.add_argument("--id", type=str, default=None)
+    sp.add_argument("--chapter", type=int, default=None)
+    sp.add_argument("--section", type=str, default=None)
+    sp.add_argument("--level", type=str, default=None, choices=["必背", "核心掌握", "理解"])
+    sp.add_argument("--student", action="store_true")
+    sp.add_argument("--follow", action="store_true")
+    sp.add_argument("--follow-only", action="store_true")
+    sp.add_argument("--limit", type=int, default=5)
+    sp.set_defaults(func=cmd_review)
+
+    sp = sub.add_parser("drill", help="分章专项训练（支持知识抽背/概念默写/辨析纠错/思考题/讨论专题/口试演练）")
+    sp.add_argument("--id", type=str, default=None)
+    sp.add_argument("--chapter", type=int, default=None)
+    sp.add_argument("--section", type=str, default=None)
+    sp.add_argument("--level", type=str, default=None, choices=["必背", "核心掌握", "理解"])
+    sp.add_argument("--action", type=str, default="知识抽背", choices=["知识抽背", "概念默写", "辨析纠错", "思考题", "讨论专题", "口试演练"])
+    sp.add_argument("--student", action="store_true")
+    sp.add_argument("--follow", action="store_true")
+    sp.add_argument("--follow-only", action="store_true")
+    sp.add_argument("--limit", type=int, default=5)
+    sp.set_defaults(func=cmd_drill)
 
     sp = sub.add_parser("routes", help="查 8 条跨章综合逻辑路径")
     sp.add_argument("route_id", nargs="?", default=None)

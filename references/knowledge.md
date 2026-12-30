@@ -9,9 +9,9 @@
 | CH0 | 绪论 | pp.1-10 | 5 | [ch-00-intro.md](chapters/ch-00-intro.md) |
 | CH1 | 第一章 马克思主义自然观 | pp.11-56 | 17 | [ch-01-nature.md](chapters/ch-01-nature.md) |
 | CH2 | 第二章 马克思主义科学技术观 | pp.57-84 | 13 | [ch-02-scitech.md](chapters/ch-02-scitech.md) |
-| CH3 | 第三章 马克思主义科学技术方法论 | pp.85-118 | 14 | [ch-03-method.md](chapters/ch-03-method.md) |
-| CH4 | 第四章 马克思主义科学技术社会论 | pp.119-151 | 11 | [ch-04-society.md](chapters/ch-04-society.md) |
-| CH5 | 第五章 中国的马克思主义科学技术观 | pp.152-208 | 13 | [ch-05-china.md](chapters/ch-05-china.md) |
+| CH3 | 第三章 马克思主义科学技术方法论 | pp.85-118 | 19 | [ch-03-method.md](chapters/ch-03-method.md) |
+| CH4 | 第四章 马克思主义科学技术社会论 | pp.119-151 | 13 | [ch-04-society.md](chapters/ch-04-society.md) |
+| CH5 | 第五章 中国的马克思主义科学技术观 | pp.152-208 | 16 | [ch-05-china.md](chapters/ch-05-china.md) |
 | CH6 | 结束语与全书贯通 | pp.209-221 | 2 | [ch-06-epilogue.md](chapters/ch-06-epilogue.md) |
 
 ## 二、8 条跨章综合逻辑路径（`knowledge.py routes`）
@@ -32,3 +32,12 @@
   - 关联知识卡：`K00-004 → K00-005 → K05-001 → K05-002 → K05-003 → K05-005 → K05-006 → K05-007 → K05-011`
 - **R08 工科研究生科研与工程实践（含车辆工程“双碳”与智联）映射线**（涉及章：1, 2, 3, 4, 5）：将生态自然观、人工自然观、技术价值负荷论、系统工程思维、科技伦理治理与高水平科技自立自强映射到新能源汽车、智能网联、LCA绿色闭环等工科场景。
   - 关联知识卡：`K01-008 → K01-017 → K02-010 → K02-013 → K04-007 → K05-012 → K05-013`
+
+## 三、全书 6 张高清学术知识图解（`assets/`）
+
+- [图 1：马克思主义自然观历史演进与三大当代形态辩证关系](../assets/fig01-nature-evolution.png)
+- [图 2：现代科学技术体系结构、发展动力与成果“三级跳”](../assets/fig02-scitech-structure.png)
+- [图 3：马克思主义科学技术方法论四维协同矩阵](../assets/fig03-methodology-matrix.png)
+- [图 4：科学技术社会运行、风险治理与科学民主决策闭环](../assets/fig04-sts-governance.png)
+- [图 5：中国的马克思主义科学技术观三阶段跃迁与“教育—科技—人才”循环](../assets/fig05-china-scitech-timeline.png)
+- [图 6：《自然辩证法概论（2025年版）》全书五大板块与八条跨章路径全景](../assets/fig06-system-overview.png)

@@ -1,6 +1,6 @@
 ---
 name: dialectics-of-nature
-description: 《自然辩证法概论（2025年版）》分章分节复习与分级抽背、85条核心术语概念辨析、50条高频易混纠错、16组学生错解四步答疑、42道中英文课堂研讨与口试问答、全书22道原书思考题精解、原创模拟命题与分项评分，以及真题风 Word (.docx) 学生卷与参考答案一键导出（内置闭卷期末A、开卷论析B、专题冲刺C三套零重合100分模拟卷及自定义JSON出卷与联校）。以马工程重点教材《自然辩证法概论（2025年版）》（第4版）全书7章、75条精讲知识卡和离线 SQLite/JSON 知识库为依据。
+description: 《自然辩证法概论（2025年版）》全书54个二级目100%覆盖复习与六模式专项抽背、85条核心术语辨析、50条高频易混纠错、51条原书精准引文、10大高频横向对比表、18组学生错解四步答疑、48道中英文课堂研讨与口试问答、全书22道原书思考题与12道研究生讨论专题精解、6张高清学术知识图解，以及真题风 Word (.docx) 试卷（内置闭卷期末A、开卷论析B、专题冲刺C三套零重合100分模卷及自定义JSON）与A4可打印速查复习手册一键导出。以马工程重点教材《自然辩证法概论（2025年版）》（第4版）全书7章、85条精讲知识卡和离线 SQLite/JSON 双轨知识库为依据。
 ---
 
 # 自然辩证法概论（2025年版）
@@ -25,14 +25,20 @@ python scripts/knowledge.py get Q015 --grade 8 9
 python scripts/knowledge.py terms "人工自然界"
 python scripts/knowledge.py terms --chapter 4 --student --limit 8
 python scripts/knowledge.py corrections --chapter 2 --limit 6
+python scripts/knowledge.py quotes "诚实代理人"
+python scripts/knowledge.py compare CMP03
+python scripts/knowledge.py compare "法兰克福"
 python scripts/knowledge.py review --chapter 3 --section 3.3 --student
 python scripts/knowledge.py review --id K04-008 --follow-only
-python scripts/knowledge.py drill --chapter 5 --level 必背 --student --limit 5
+python scripts/knowledge.py drill --chapter 5 --action 知识抽背 --level 必背 --student --limit 5
+python scripts/knowledge.py drill --chapter 4 --action 概念默写 --student --limit 6
+python scripts/knowledge.py drill --chapter 2 --action 讨论专题 --student --limit 4
 python scripts/knowledge.py routes
 python scripts/knowledge.py routes R01
 python scripts/knowledge.py teaching "观察渗透理论" --view 答疑
 python scripts/knowledge.py teaching TC14 --view 评分
 python scripts/knowledge.py questions --use textbook_reflection --chapter 5
+python scripts/knowledge.py questions --use practice --limit 12
 python scripts/knowledge.py questions --knowledge K04-008
 python scripts/knowledge.py blueprint --chapter 3 --difficulty 提高
 python scripts/knowledge.py methods M09
@@ -48,15 +54,19 @@ python scripts/export_exam.py --paper 开卷论析B --out-dir ./output
 python scripts/export_exam.py --paper 专题冲刺C --out-dir ./output
 python scripts/export_exam.py --json 自定义试卷.json --out-dir ./output
 python scripts/check_exam_pair.py ./output/闭卷期末A_学生卷.docx ./output/闭卷期末A_参考答案.docx
+python scripts/export_handbook.py --mode full --out ./output/自然辩证法2025版_全量速查手册.docx
+python scripts/export_handbook.py --mode compact --out ./output/自然辩证法2025版_考场精简手册.docx
 ```
 
 按需读取对应参考手册（避免无故全量读取）：
-- [全书知识体系总目录](references/knowledge.md)（直达 `references/chapters/ch-00-intro.md` ~ `ch-06-epilogue.md` 七份分章精讲与 8 条跨章逻辑线）
-- [数据库与 CLI 命令说明](references/database.md) · [风格宪章](references/style-guide.md)
+- [全书知识体系总目录](references/knowledge.md)（直达 `references/chapters/ch-00-intro.md` ~ `ch-06-epilogue.md` 七份分章精讲、8 条跨章逻辑线与 6 张高清学术知识图解 `assets/fig01`–`fig06`）
+- [数据库与 CLI 命令说明](references/database.md) · [风格宪章](references/style-guide.md) · [安装与使用](安装与使用.md)
+- [51 条原书精准引文与 10 大高频对比表](references/quotes-and-comparisons.md)
 - [题型作答与分项评分规范](references/answering.md) · [命题规则与考法蓝图](references/exam-design.md)
-- [50 条高频易混纠错手册](references/corrections.md) · [16 组学生错解四步答疑实录](references/tutoring-cases.md)
-- [22 道原书思考题精解与工科讨论专题](references/practice.md) · [42 道中英文课堂研讨与口试手册](references/interview-guide.md)
+- [50 条高频易混纠错手册](references/corrections.md) · [18 组学生错解四步答疑实录](references/tutoring-cases.md)
+- [22 道原书思考题与 12 道课堂讨论专题](references/practice.md) · [48 道中英文课堂研讨与口试手册](references/interview-guide.md)
 - [闭卷期末模拟卷 A](references/mock-paper-a.md) · [开卷论析模拟卷 B](references/mock-paper-b.md) · [新版重点冲刺卷 C](references/mock-paper-c.md)
+- [维护与更新规范](references/maintenance.md) · [更新记录](references/changelog.md)
 
 ## 工作方式
 

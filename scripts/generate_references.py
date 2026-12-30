@@ -32,6 +32,8 @@ def generate_all():
     cards = load("knowledge.json")
     terms = load("terms.json")
     corrs = load("corrections.json")
+    quotes = load("quotes.json")
+    cmps = load("comparisons.json")
     qs = load("question_bank.json")
     bp = load("blueprints.json")
     tcs = load("teaching_cases.json")
@@ -59,7 +61,26 @@ def generate_all():
     for r in cur["routes"]:
         lines.append(f"- **{r['id']} {r['name']}**（涉及章：{', '.join(str(x) for x in r['chapters'])}）：{r['reason']}")
         lines.append(f"  - 关联知识卡：`{' → '.join(r['ids'])}`")
+    lines += [
+        "",
+        "## 三、全书 6 张高清学术知识图解（`assets/`）",
+        "",
+        "- [图 1：马克思主义自然观历史演进与三大当代形态辩证关系](../assets/fig01-nature-evolution.png)",
+        "- [图 2：现代科学技术体系结构、发展动力与成果“三级跳”](../assets/fig02-scitech-structure.png)",
+        "- [图 3：马克思主义科学技术方法论四维协同矩阵](../assets/fig03-methodology-matrix.png)",
+        "- [图 4：科学技术社会运行、风险治理与科学民主决策闭环](../assets/fig04-sts-governance.png)",
+        "- [图 5：中国的马克思主义科学技术观三阶段跃迁与“教育—科技—人才”循环](../assets/fig05-china-scitech-timeline.png)",
+        "- [图 6：《自然辩证法概论（2025年版）》全书五大板块与八条跨章路径全景](../assets/fig06-system-overview.png)",
+    ]
     (REF_DIR / "knowledge.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    ch_diagrams = {
+        1: ("图 1：马克思主义自然观历史演进与三大当代形态辩证关系", "../../assets/fig01-nature-evolution.png"),
+        2: ("图 2：现代科学技术体系结构、发展动力与成果“三级跳”", "../../assets/fig02-scitech-structure.png"),
+        3: ("图 3：马克思主义科学技术方法论四维协同矩阵", "../../assets/fig03-methodology-matrix.png"),
+        4: ("图 4：科学技术社会运行、风险治理与科学民主决策闭环", "../../assets/fig04-sts-governance.png"),
+        5: ("图 5：中国的马克思主义科学技术观三阶段跃迁与“教育—科技—人才”循环", "../../assets/fig05-china-scitech-timeline.png"),
+    }
 
     # 2. Per-chapter manuals (references/chapters/ch-00..ch-06.md)
     for ch in cur["chapters"]:
@@ -73,6 +94,11 @@ def generate_all():
             "",
             f"> **本章主旨**：{ch['summary']}",
             "",
+        ]
+        if cnum in ch_diagrams:
+            cap, rel_img = ch_diagrams[cnum]
+            out += [f"![{cap}]({rel_img})", ""]
+        out += [
             "## 节次结构与掌握层级",
             "",
         ]
@@ -141,8 +167,8 @@ def generate_all():
             ]
     (REF_DIR / "corrections.md").write_text("\n".join(clines), encoding="utf-8")
 
-    # 4. references/tutoring-cases.md (16 four-step tutoring cases)
-    tlines = ["# 学生错解四步答疑实录（全章 16 组）", "", "每组实录均遵循“肯定正确要点→定位首个偏差→还原教材逻辑与示范改写→变情境追问”四步法。", ""]
+    # 4. references/tutoring-cases.md (18 four-step tutoring cases)
+    tlines = [f"# 学生错解四步答疑实录（全章 {len(tcs)} 组）", "", "每组实录均遵循“肯定正确要点→定位首个偏差→还原教材逻辑与示范改写→变情境追问”四步法。", ""]
     for tc in tcs:
         tlines += [
             f"## {tc['id']}　{tc['topic']}（第 {tc['chapter']} 章 {tc['section']} · p.{tc['pages']}）",
@@ -158,9 +184,11 @@ def generate_all():
         ]
     (REF_DIR / "tutoring-cases.md").write_text("\n".join(tlines), encoding="utf-8")
 
-    # 5. references/interview-guide.md (42 zh/en seminar & oral Q&A)
-    ilines = ["# 课堂研讨、答辩追问与中英文科技哲学口试手册（42 题）", ""]
-    for lang, label in [("zh", "一、中文课堂研讨与答辩追问（30 题）"), ("en", "二、英文科技哲学与伦理交流问答（12 题）")]:
+    # 5. references/interview-guide.md (48 zh/en seminar & oral Q&A)
+    zh_cnt = sum(1 for x in iqs if x["lang"] == "zh")
+    en_cnt = sum(1 for x in iqs if x["lang"] == "en")
+    ilines = [f"# 课堂研讨、答辩追问与中英文科技哲学口试手册（{len(iqs)} 题）", ""]
+    for lang, label in [("zh", f"一、中文课堂研讨与答辩追问（{zh_cnt} 题）"), ("en", f"二、英文科技哲学与伦理交流问答（{en_cnt} 题）")]:
         ilines += [f"## {label}", ""]
         for iq in [x for x in iqs if x["lang"] == lang]:
             ilines += [
@@ -174,11 +202,12 @@ def generate_all():
             ]
     (REF_DIR / "interview-guide.md").write_text("\n".join(ilines), encoding="utf-8")
 
-    # 6. references/practice.md (22 textbook reflections + 4 engineering/seminar practice questions)
+    # 6. references/practice.md (22 textbook reflections + 12 seminar practice questions)
+    prac_qs = [x for x in qs if x["use"] == "practice"]
     plines = [
-        "# 全书 22 道原书思考题精解与工科课程讨论专题",
+        f"# 全书 22 道原书思考题精解与 {len(prac_qs)} 道研究生课堂讨论专题",
         "",
-        "完整收录《自然辩证法概论（2025年版）》第一至五章全部 22 道章末思考题规范解答与分步采分点，以及结合高校工科（含车辆工程）课堂研讨设计的 4 道专题实战题。",
+        f"完整收录《自然辩证法概论（2025年版）》第一至五章全部 22 道章末思考题规范解答与分步采分点，以及覆盖自然观、科技划界、双刃剑、波普尔、技术价值论、观察渗透理论、现代科技革命、创新型国家与车辆工程“双减”等 {len(prac_qs)} 道经典研究生课堂讨论题。",
         "",
         "## 一、全书 22 道原书思考题精解（R01–R22）",
         "",
@@ -194,8 +223,8 @@ def generate_all():
             plines.append(f"- {st}")
         plines += [f"- *评分提示*：{q['grading_notes']}｜关联知识：`{', '.join(q['knowledge'])}`", ""]
 
-    plines += ["## 二、课堂讨论与工科跨学科专题（Q027–Q030）", ""]
-    for q in [x for x in qs if x["use"] == "practice"]:
+    plines += [f"## 二、研究生课堂讨论与工科跨学科专题（共 {len(prac_qs)} 题）", ""]
+    for q in prac_qs:
         plines += [
             f"### {q['id']}　{q['title']}（{q['points']} 分 · p.{q['book_pages']}）",
             f"**题干**：{q['prompt']}",
@@ -248,6 +277,28 @@ def generate_all():
                 ]
                 qno += 1
         (REF_DIR / fname).write_text("\n".join(ml), encoding="utf-8")
+
+    # 8. references/quotes-and-comparisons.md (51 quotes + 10 comparison matrices)
+    ql = [
+        f"# 《自然辩证法概论（2025年版）》{len(quotes)} 条原书权威引文与 {len(cmps)} 大高频对比表",
+        "",
+        "适用于闭卷精准默写、开卷高分引证与论述题横向比较框架快速调用。",
+        "",
+        f"## 一、{len(cmps)} 大高频横向对比表（`knowledge.py compare`）",
+        "",
+    ]
+    for cmp in cmps:
+        ql += [f"### {cmp['id']}　{cmp['title']}（p.{cmp['book_pages']}）", ""]
+        ql.append("| " + " | ".join(cmp["columns"]) + " |")
+        ql.append("|" + "|".join(["---"] * len(cmp["columns"])) + "|")
+        for row in cmp["rows"]:
+            ql.append("| " + " | ".join(row) + " |")
+        ql += ["", f"> **考场要点**：{cmp['takeaway']}　｜　关联知识：`{', '.join(cmp['related_knowledge'])}`", ""]
+
+    ql += [f"## 二、{len(quotes)} 条原书精准引文库（`knowledge.py quotes`）", "", "| 编号 | 章节 | 页码 | 出处/人物 | 原书引文 | 考场用法 |", "|---|---|---|---|---|---|"]
+    for qt in quotes:
+        ql.append(f"| {qt['id']} | CH{qt['chapter']} | p.{qt['book_pages']} | {qt['speaker']}（{qt['source']}） | “{qt['quote']}” | {qt['exam_usage']} |")
+    (REF_DIR / "quotes-and-comparisons.md").write_text("\n".join(ql) + "\n", encoding="utf-8")
 
     print("Generated all references/ markdown manuals and mock papers successfully!")
 

@@ -1,11 +1,14 @@
 {
   "checks": {
-    "manifest_sha256": "OK (9 files)",
-    "relational_and_sqlite": "OK ({'chapters': 7, 'routes': 8, 'knowledge': 75, 'terms': 85, 'corrections': 50, 'questions': 52, 'teaching_cases': 16, 'interview_qa': 42})",
-    "cli_subcommands": "OK (25 commands verified)",
-    "mock_papers_and_docx": "OK (3 papers JSON check + Word export + pair check passed)",
+    "manifest_sha256": "OK (11 files)",
+    "toc_coverage_and_sqlite": "OK (54/54 TOC subsections covered; {'chapters': 7, 'routes': 8, 'knowledge': 85, 'terms': 85, 'corrections': 50, 'quotes': 51, 'comparisons': 10, 'questions': 60, 'teaching_cases': 18, 'interview_qa': 48})",
+    "cli_subcommands": "OK (34 commands verified)",
+    "representative_cases": "OK (12 cases passed)",
+    "word_exports": "OK (3 mock papers + pair check + full/compact handbooks passed)",
+    "visual_assets": "OK (6 academic PNG diagrams + 2 responsive JPG covers)",
     "privacy_and_links": "OK (zero local paths, zero emails, zero broken links)"
   },
   "passed": true,
-  "python_version": "3.7.8"
+  "version": "1.1.0",
+  "python_version": "3.11.5"
 }

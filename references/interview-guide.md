@@ -1,6 +1,6 @@
-# 课堂研讨、答辩追问与中英文科技哲学口试手册（42 题）
+# 课堂研讨、答辩追问与中英文科技哲学口试手册（48 题）
 
-## 一、中文课堂研讨与答辩追问（30 题）
+## 一、中文课堂研讨与答辩追问（33 题）
 
 ### IQ-ZH-01　学科定位（CH0）
 - **问题**：你作为工科/理科硕士研究生，为什么还要学《自然辩证法概论》这门思政选修课？
@@ -212,7 +212,28 @@
 - **进阶追问**：请具体说出你硕士研究方向中最核心的一个矛盾，并尝试用辩证思维拆解它。
 - **关联知识**：`K06-001, K03-001, K05-013`
 
-## 二、英文科技哲学与伦理交流问答（12 题）
+### IQ-ZH-31　历史与逻辑统一（CH3）
+- **问题**：写研究生开题文献综述时，怎样体现“历史与逻辑的统一”而不是堆砌年代大事记？
+- **口述示范**：不能按发表年份流水账罗列论文，而要以核心科学问题演进为逻辑主线，把前人工作归类为不同技术路线与阶段范式，揭示每一代方案解决了什么矛盾又遗留了什么瓶颈，从而自然推导出自己课题的逻辑起点。
+- **核心要点**：历史起点即逻辑起点；剔除偶然枝节揭示演变规律；以核心矛盾串联文献范式
+- **进阶追问**：如何把“问题导向”与文献综述的逻辑收口衔接起来？
+- **关联知识**：`K03-001, K03-016`
+
+### IQ-ZH-32　DeepSeek与AI学术交流（CH4）
+- **问题**：2025版教材第四章提到了e-科学和DeepSeek等人工智能学术交流，这对科研组织方式带来了什么变化？
+- **口述示范**：它推动科研共同体从松散的“机械连带”迈向跨学科跨地域深度分工互补的“有机连带”，大幅降低跨领域知识检索、代码建模与协作门槛；但同时也带来幻觉核查、知识产权边界和学术诚信新考验，须配以科研诚信规范和批判性思维检验。
+- **核心要点**：有机连带跨界协作；降低跨学科门槛加速知识整合；配套批判性思维与学术诚信红线
+- **进阶追问**：在写论文时如何区分合规的AI辅助润色与违规的AI代写？
+- **关联知识**：`K04-013, K04-010, K03-005`
+
+### IQ-ZH-33　新质生产力（CH5）
+- **问题**：请用教材2025版口径一句话概括什么是“新质生产力”，并说明为什么发展它要强调“因地制宜”？
+- **口述示范**：教材界定其为以高技术、高效能、高质量为特征的先进生产力，由前沿和颠覆性科技创新催生。强调“因地制宜”体现了辩证法具体问题具体分析原则，各地资源禀赋、产业基础与科研条件不同，须立足自身优势防止一哄而上、同质化泡沫。
+- **核心要点**：高技术高效能高质量；科技创新特别是颠覆性技术催生；因地制宜体现具体问题具体分析
+- **进阶追问**：发展新质生产力与“教育、科技、人才良性循环”是什么关系？
+- **关联知识**：`K05-012, K05-007`
+
+## 二、英文科技哲学与伦理交流问答（15 题）
 
 ### IQ-EN-01　Dialectics of Nature Scope（CH0）
 - **问题**：How would you explain the scope of 'Dialectics of Nature' to an international peer in engineering?
@@ -297,3 +318,24 @@
 - **核心要点**：Self-reliance + open innovation ecosystem；Education-S&T-talent integration；Innovation balanced with 'AI for Good' governance
 - **进阶追问**：Why is breaking 'four-onlys' evaluation vital for fostering original research?
 - **关联知识**：`K05-006, K05-007, K05-009`
+
+### IQ-EN-13　Artificial vs Humanized Nature（CH1）
+- **问题**：How do you distinguish pristine nature, humanized nature, and artificial nature in Marxist philosophy?
+- **口述示范**：Pristine nature is the original material world. Humanized nature refers to nature perceived, observed, or conceptualized by humans, while artificial nature—nested inside humanized nature—is the systemic nature created through science and technology. All three continuously exchange matter, energy, and information, and modern engineering should build ecological artificial nature.
+- **核心要点**：Artificial nature is a subset of humanized nature；All originate from pristine nature；Goal: ecological artificial nature
+- **进阶追问**：Which category does a smart city digital twin belong to?
+- **关联知识**：`K01-008`
+
+### IQ-EN-14　Strategic Thinking & Top-Level Design（CH3）
+- **问题**：Why does the 2025 edition add 'strategic thinking and top-level design' to scientific methodology?
+- **口述示范**：Modern big science and interdisciplinary engineering demand both overarching vision and meticulous execution. Strategic thinking aligns research with long-term scientific frontiers and societal needs, while tactical thinking handles concrete experiments—uniting macro top-level design with iterative empirical exploration.
+- **核心要点**：Macro direction united with micro execution；Strategic firmness + tactical flexibility；Applies to ordinary researchers, not only leaders
+- **进阶追问**：How do you balance top-level architecture with agile prototyping in engineering?
+- **关联知识**：`K03-008, K03-011`
+
+### IQ-EN-15　New Quality Productive Forces（CH5）
+- **问题**：How does the 2025 textbook frame 'New Quality Productive Forces' and the integration of education, S&T, and talent?
+- **口述示范**：It defines New Quality Productive Forces by high technology, high efficiency, and high quality, catalyzed by frontier and disruptive innovation. Education forms the foundation, S&T is the key, and talent is the root—integrating all three creates a self-reinforcing cycle that drives high-quality modernization.
+- **核心要点**：High-tech, high-efficiency, high-quality；Education as foundation, S&T as key, talent as root；Virtuous cycle supporting modernization
+- **进阶追问**：How does reforming 'four-onlys' evaluation unlock young researchers' creativity?
+- **关联知识**：`K05-007, K05-008, K05-012`

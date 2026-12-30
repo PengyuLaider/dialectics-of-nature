@@ -17,6 +17,8 @@ JSON_FILES = [
     "knowledge.json",
     "terms.json",
     "corrections.json",
+    "quotes.json",
+    "comparisons.json",
     "question_bank.json",
     "blueprints.json",
     "teaching_cases.json",
@@ -41,6 +43,8 @@ def build_sqlite():
     knowledge = load_json("knowledge.json")
     terms = load_json("terms.json")
     corrections = load_json("corrections.json")
+    quotes = load_json("quotes.json")
+    comparisons = load_json("comparisons.json")
     questions = load_json("question_bank.json")
     blueprints = load_json("blueprints.json")
     teaching = load_json("teaching_cases.json")
@@ -168,9 +172,33 @@ def build_sqlite():
             cross_link_json TEXT NOT NULL
         );
 
+        CREATE TABLE quotes (
+            id TEXT PRIMARY KEY,
+            chapter INTEGER NOT NULL,
+            book_pages TEXT NOT NULL,
+            speaker TEXT NOT NULL,
+            quote TEXT NOT NULL,
+            source TEXT NOT NULL,
+            exam_usage TEXT NOT NULL,
+            related_knowledge_json TEXT NOT NULL
+        );
+
+        CREATE TABLE comparisons (
+            id TEXT PRIMARY KEY,
+            chapter INTEGER NOT NULL,
+            title TEXT NOT NULL,
+            book_pages TEXT NOT NULL,
+            columns_json TEXT NOT NULL,
+            rows_json TEXT NOT NULL,
+            takeaway TEXT NOT NULL,
+            related_knowledge_json TEXT NOT NULL
+        );
+
         CREATE INDEX idx_knowledge_ch_sec ON knowledge(chapter, section);
         CREATE INDEX idx_terms_ch ON terms(chapter);
         CREATE INDEX idx_corrections_ch ON corrections(chapter);
+        CREATE INDEX idx_quotes_ch ON quotes(chapter);
+        CREATE INDEX idx_comparisons_ch ON comparisons(chapter);
         CREATE INDEX idx_questions_use_ch ON questions(use, chapter);
         CREATE INDEX idx_teaching_ch ON teaching_cases(chapter);
         CREATE INDEX idx_interview_lang_ch ON interview_qa(lang, chapter);
@@ -241,6 +269,28 @@ def build_sqlite():
             ),
         )
 
+    for qt in quotes:
+        cur.execute(
+            "INSERT INTO quotes VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                qt["id"], qt["chapter"], qt["book_pages"], qt["speaker"],
+                qt["quote"], qt["source"], qt["exam_usage"],
+                json.dumps(qt["related_knowledge"], ensure_ascii=False),
+            ),
+        )
+
+    for cmp in comparisons:
+        cur.execute(
+            "INSERT INTO comparisons VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                cmp["id"], cmp["chapter"], cmp["title"], cmp["book_pages"],
+                json.dumps(cmp["columns"], ensure_ascii=False),
+                json.dumps(cmp["rows"], ensure_ascii=False),
+                cmp["takeaway"],
+                json.dumps(cmp["related_knowledge"], ensure_ascii=False),
+            ),
+        )
+
     for q in questions:
         cur.execute(
             "INSERT INTO questions VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
@@ -302,8 +352,8 @@ def build_sqlite():
 
     manifest = {
         "skill": "dialectics-of-nature",
-        "version": "1.0.0",
-        "schema_version": 1,
+        "version": "1.1.0",
+        "schema_version": 2,
         "textbook": curriculum["textbook"],
         "chapters_count": len(curriculum["chapters"]),
         "sections_count": section_count,
@@ -312,17 +362,21 @@ def build_sqlite():
         "knowledge_count": len(knowledge),
         "terms_count": len(terms),
         "corrections_count": len(corrections),
+        "quotes_count": len(quotes),
+        "comparisons_count": len(comparisons),
         "question_count": len(questions),
         "textbook_reflections_count": refl_count,
+        "seminar_practice_count": sum(1 for x in questions if x["use"] == "practice"),
         "model_papers_count": len(blueprints["model_papers"]),
         "writing_methods_count": len(blueprints["writing_methods"]),
         "teaching_cases_count": len(teaching),
         "interview_qa_count": len(interview),
         "interview_zh_count": sum(1 for x in interview if x["lang"] == "zh"),
         "interview_en_count": sum(1 for x in interview if x["lang"] == "en"),
+        "diagrams_count": len(list((SKILL_ROOT / "assets").glob("fig*.png"))),
         "chapter_counts": ch_counts,
-        "coverage": "《自然辩证法概论（2025年版）》绪论+五章+结束语全分节精讲、85条核心概念辨析、50条高频纠错、22道原书思考题、3套零重合100分模拟卷、16组四步错解答疑、42道中英文讨论与口试问答及Word一键导出",
-        "content_origin": "2025年版教材结构化提炼、页码锚点对照、原创模拟题与评分标准、四步答疑实录与工科课程应用拓展（不含教材原文扫描件或私人路径）",
+        "coverage": "《自然辩证法概论（2025年版）》绪论+五章+结束语54个二级目100%全覆盖（85条精讲卡）、85条术语辨析、50条纠错、51条原书引文、10张高频对比表、60道题库（含22思考题+12讨论专题+3套零重合100分模拟卷）、18组四步答疑、48道中英文口试、6张高清知识图解及Word试卷/速查手册一键导出",
+        "content_origin": "2025年版教材结构化提炼、页码锚点对照、原创模拟题与评分标准、四步答疑实录、自制矢量知识图解与工科课程应用拓展（不含教材原文扫描件或私人路径）",
         "sha256": hashes,
     }
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
